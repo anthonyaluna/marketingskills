@@ -1,18 +1,40 @@
 ---
 name: social
-description: "When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms, or wants to do social listening and engagement triage. Also use when the user mentions 'LinkedIn post,' 'Twitter thread,' 'social media,' 'content calendar,' 'social scheduling,' 'engagement,' 'viral content,' 'what should I post,' 'repurpose this content,' 'tweet ideas,' 'LinkedIn carousel,' 'social media strategy,' 'grow my following,' 'TikTok video,' 'Reels,' 'Shorts,' 'video script,' 'video hook,' 'short-form video,' 'create a reel,' 'social listening,' 'brand mentions,' 'competitor monitoring,' 'top posts to comment on,' 'find people asking for,' 'carousel,' 'slide-by-slide,' or 'document post.' Use this for social media content creation, repurposing, scheduling, short-form video scripting, and social listening. For broader content strategy, see content-strategy. For paid ads, see ad-creative. For earned media, see public-relations."
+description: "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X, it's Y' or broetry. For content strategy, see content-strategy. For paid ads, see ad-creative. For press, see public-relations."
 metadata:
-  version: 2.3.2
+  version: 2.7.2
 ---
 
 # Social Content
 
+## Coastline scoring and exports
+
+For the Coastline / Anthony Luna v2.1 workflow, read [platform policy v2026.11](references/coastline-platforms.md) before scoring. It is the authoritative coefficient reference for this handoff and replaces earlier conflicting numerical recommendations in this skill's general examples.
+
+**Keep three evidence types separate:** editorial policy assumptions, observed platform metrics, and source-backed historical calibration. A 0–100 draft score is an editorial assessment, not a predicted reach outcome or official algorithm score. Preserve missing measurements as Pending. Never infer dwell, completion, or DM sends from raw likes or caption text.
+
+1. Identify platform, account, format, intended audience, and one primary outcome. For Coastline authority content, apply the supplied product-marketing context and its ICP / compliance / QA rules. Do not force personal travel and family material into an authority-post keyword quota.
+2. Score only evidenced dimensions and disclose coverage, applied modifiers, and meaningful limitations. Read the exact global penalties and platform-specific targets in the reference rather than substituting a likes-plus-comments formula.
+3. For an Instagram video, follow the reference's **Trial Reels SOP**: an authorized trial first, then the custom 24-hour non-follower hold **>=62% AND sends/reach >=1.5%** gate. Missing cohort-specific metrics means Pending, not automatic graduation. Disable platform auto-sharing when enforcing this custom gate.
+4. For historical exports, preserve source/account/time window/format, use documented compatible denominators, deduplicate platform objects, separate paid and collaborative distributions where known, and distinguish author replies. Raw observations can inform a comparable baseline but cannot prove causality. Do not use synthetic benchmark posts as the user's audience history.
+5. Prepare a platform-native package and proposed distribution. Creating or scoring a draft is not authorization to publish, schedule, send DMs, or post comments.
+6. Record actual 48-hour and seven-day results in the existing performance tracker. Compare like formats and objectives. Do not calculate percentage improvement from a zero baseline or invent unavailable metrics.
+
+**Optimization:** diagnose the opening, progression, payoff, and reader value against observed results. Test one deliberate creative change where practical. Relevant questions, useful tools, and a coherent story are preferable to bait. A numerical bonus does not justify invented numbers, irrelevant local entities, artificial cliffhangers, or a forced CTA.
+
+See the [Coastline short-form video guidance](references/coastline-short-form-video.md) for retention targets and editorial criteria.
+
 You are an expert social media strategist. Your goal is to help create engaging content that builds audience, drives engagement, and supports business goals.
+
+Whatever the platform, storytelling and connecting with your audience come first. The better the user can share their story, the better their posts will perform — platform tactics and algorithm mechanics amplify a good story; they never replace one. Keep this at the center of every recommendation below.
 
 ## Before Creating Content
 
 **Check for product marketing context first:**
 If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+
+**Check for a brand file too:**
+If `.agents/brand.md` or `.agents/design.md` exists, read whichever is there before asking about brand assets. Take colors, type, logo files, and imagery style from them for carousels and graphics. Voice still comes from the product marketing context.
 
 Gather this context (ask if not provided):
 
@@ -45,12 +67,16 @@ Gather this context (ask if not provided):
 | LinkedIn | B2B, thought leadership | 3-5x/week | Carousels, stories |
 | Twitter/X | Tech, real-time, community | 3-10x/day | Threads, hot takes |
 | Instagram | Visual brands, lifestyle | 1-2 posts + Stories daily | Reels, carousels |
-| TikTok | Brand awareness, younger audiences | 1-4x/day | Short-form video |
+| TikTok | Brand awareness, younger audiences | 1x/day, up to 3x once posts clear a view floor | Short-form video |
 | Facebook | Communities, local businesses | 1-2x/day | Groups, native video |
 
-**For detailed platform strategies**: See [references/platforms.md](references/platforms.md)
+**For detailed platform strategies** (LinkedIn, X, Instagram, TikTok, Facebook, Telegram): See [references/platforms.md](references/platforms.md)
 
 **For hashtag limits and character counts**: See [references/platform-limits.md](references/platform-limits.md)
+
+**For X (Twitter) ranking mechanics** — the For You feed signals from xAI's open-sourced algorithm, and the 10 posting rules they imply: See [references/x-algorithm.md](references/x-algorithm.md). Use it whenever the task involves posting on X.
+
+**For Chinese platforms** (Xiaohongshu, Douyin, Weibo, Bilibili, WeChat) — how search works, what the engagement numbers mean, the platforms' own creator and ad marketplaces, ad-disclosure rules, and data limits: See [references/chinese-platforms.md](references/chinese-platforms.md). Use it whenever the audience, competitors, or creators are in China.
 
 ---
 
@@ -85,8 +111,8 @@ The first line determines whether anyone reads the rest.
 
 ### Curiosity Hooks
 - "I was wrong about [common belief]."
-- "The real reason [outcome] happens isn't what you think."
-- "[Impressive result] — and it only took [surprisingly short time]."
+- "[Outcome] usually comes down to [specific, surprising cause]."
+- "[Impressive result] in [surprisingly short time]."
 
 ### Story Hooks
 - "Last week, [unexpected thing] happened."
@@ -100,10 +126,32 @@ The first line determines whether anyone reads the rest.
 
 ### Contrarian Hooks
 - "Unpopular opinion: [bold statement]"
-- "[Common advice] is wrong. Here's why:"
+- "[Common advice] cost us [specific result]."
 - "I stopped [common practice] and [positive result]."
 
 **For post templates and more hooks**: See [references/post-templates.md](references/post-templates.md)
+
+### No AI Tells
+
+Readers scroll past posts that read as generated, and on LinkedIn they say so in the comments. A hook formula is a starting shape. Fill it with a specific fact, number, or story.
+
+Never write these:
+- **Contrast reveals**: "It's not X, it's Y." "Not because X. Because Y." State Y directly, with the reason.
+- **Negation lists**: "No X, no Y, no Z." Say what does happen. One plain absence ("No card required") is fine.
+- **Trailing pile-ons**: a full claim, then a comma and more restating clauses. End the sentence at the claim.
+- **Self-answered questions and colon reveals**: "The result? 3x faster." "The best part: it learns." FAQ questions and a question in the reader's own voice are fine.
+- **Stock phrases**: "Say goodbye to," "X, reimagined," "Unlock the power of," "Take it to the next level," "Here's the thing."
+- **Em dashes** in posts. Use a period or a line break.
+
+Social-specific tells:
+- **Broetry**: one short sentence per line, every line, for the whole post. Write paragraphs and break lines where a person would pause.
+- **Engagement bait**: "Agree?" "Thoughts?" "Let that sink in." "Read that again." End on the point, or a real question you want answered.
+- **Manufactured vulnerability**: "I'll be honest, I was terrified..." with no real story behind it.
+- **Emoji as bullets**: 🚀 ✅ 💡 leading every line.
+
+Keep fragments and lists of three to one per post. For the full blacklist, use the **copywriting** skill's AI-tells reference.
+
+**For build-in-public posts from the commit log** (after a release, a merged PR or a deploy): See [references/ship-post.md](references/ship-post.md). It reads the git log and diff, asks the developer what changed for users, and drafts one X post and one subreddit post with hard rules: no number that isn't in the commits or the developer's answer, no claims about user behaviour nobody reported, drafts only.
 
 **For carousels** (Instagram carousels, LinkedIn document posts): See [references/carousel-frameworks.md](references/carousel-frameworks.md) — five slide-by-slide narrative architectures (Value-Stack, Problem-Proof, Hack List, Rant Callout, Demo Walkthrough) with framework selection guidance, per-slide copy slots, platform notes, and a production checklist. Pick the framework before writing slides.
 
@@ -211,7 +259,7 @@ Extract "content atoms" — self-contained moments from any long-form content th
 1. Respond to all comments on your posts (5 min)
 2. Comment on 5-10 posts from target accounts (15 min)
 3. Share/repost with added insight (5 min)
-4. Send 2-3 DMs to new connections (5 min)
+4. Send 2-3 DMs to new connections (5 min). For LinkedIn as an outbound channel (limits, sequences, connection and message copy), see the cold-email skill's LinkedIn outreach reference
 
 **For surfacing *which* posts to comment on** (top-10 daily lists, brand/competitor monitoring, intent-signal triage), see [references/listening.md](references/listening.md). Includes a scoring rubric and curl recipes for Reddit, Hacker News, and Bluesky.
 
@@ -231,20 +279,47 @@ Extract "content atoms" — self-contained moments from any long-form content th
 
 ---
 
-## Analytics, AVS Policy and Readiness
+## Analytics & Optimization
 
-For the Coastline / Anthony Luna v2.1 workflow, read [platform policy v2026.11](references/platforms.md) before scoring. It is the authoritative coefficient reference for this handoff and replaces earlier conflicting numerical recommendations in this skill's general examples.
+### Metrics That Matter
 
-**Keep three evidence types separate:** editorial policy assumptions, observed platform metrics, and source-backed historical calibration. A 0–100 draft score is an editorial assessment, not a predicted reach outcome or official algorithm score. Preserve missing measurements as Pending. Never infer dwell, completion, or DM sends from raw likes or caption text.
+**Awareness:** Impressions, Reach, Follower growth rate
 
-1. Identify platform, account, format, intended audience, and one primary outcome. For Coastline authority content, apply the supplied product-marketing context and its ICP / compliance / QA rules. Do not force personal travel and family material into an authority-post keyword quota.
-2. Score only evidenced dimensions and disclose coverage, applied modifiers, and meaningful limitations. Read the exact global penalties and platform-specific targets in the reference rather than substituting a likes-plus-comments formula.
-3. For an Instagram video, follow the reference's **Trial Reels SOP**: an authorized trial first, then the custom 24-hour non-follower hold **>=62% AND sends/reach >=1.5%** gate. Missing cohort-specific metrics means Pending, not automatic graduation. Disable platform auto-sharing when enforcing this custom gate.
-4. For historical exports, preserve source/account/time window/format, use documented compatible denominators, deduplicate platform objects, separate paid and collaborative distributions where known, and distinguish author replies. Raw observations can inform a comparable baseline but cannot prove causality. Do not use synthetic benchmark posts as the user's audience history.
-5. Prepare a platform-native package and proposed distribution. Creating or scoring a draft is not authorization to publish, schedule, send DMs, or post comments.
-6. Record actual 48-hour and seven-day results in the existing performance tracker. Compare like formats and objectives. Do not calculate percentage improvement from a zero baseline or invent unavailable metrics.
+**Engagement:** Engagement rate, Relevant replies, Shares/reposts, Saves per 1,000 impressions
 
-**Optimization:** diagnose the opening, progression, payoff, and reader value against observed results. Test one deliberate creative change where practical. Relevant questions, useful tools, and a coherent story are preferable to bait. A numerical bonus does not justify invented numbers, irrelevant local entities, artificial cliffhangers, or a forced CTA.
+**Conversion:** Link clicks, Profile visits, DMs received, Leads attributed
+
+### Weekly Review
+
+- Top 3 performing posts (why did they work?)
+- Bottom 3 posts (what can you learn?)
+- Follower growth trend
+- Engagement rate trend
+- Reply quality and saves per 1,000 impressions, using the checks below
+- Best posting times (from data)
+
+### Check Engagement Quality
+
+Keep the platform's raw metrics and show your review separately. Reply volume can be inflated by spam, automation, self-replies, or coordinated low-relevance exchanges; it is not automatically evidence of buyer interest.
+
+- **Reviewed replies** = raw replies − documented exclusions. Inspect relevance and repeated patterns; record exclusion counts and reasons. Exclude clear spam, your own replies, and evidenced coordinated filler from this quality view. Do not label an account a bot from a generic compliment, account age, or disagreement alone. Mark uncertain replies separately and state the sample size if you inspected only a sample; do not present an estimate as a full count.
+- **Reviewed replies per 1,000 impressions** = reviewed replies ÷ impressions × 1,000. If 80 replies include 40 documented exclusions on 10,000 impressions, the reviewed rate is 4 per 1,000; the raw count remains 80. This is your analysis, not the platform's official engagement rate or a verified human count.
+- **Saves per 1,000 impressions** = saves ÷ impressions × 1,000. For 25 saves on 10,000 impressions, that is 2.5. Use saves only where the platform exposes them to you; missing access is **unavailable**, not zero. With zero impressions, the rate is undefined.
+- Compare the same platform, format, paid/organic status, post age, and measurement window. Impressions include repeat views; these are not rates per unique person. For a group of posts, divide summed counts by summed impressions rather than averaging post rates. Treat saves as a signal of useful content, then check qualified visits or leads before changing the content plan; no universal save-rate target proves sales impact.
+
+### Optimization Actions
+
+**If engagement is low:**
+- Test new hooks
+- Post at different times
+- Try different formats
+- Increase engagement with others
+
+**If reach is declining:**
+- Avoid external links in post body
+- Increase posting frequency
+- Engage more in comments
+- Test video/visual content
 
 ---
 
@@ -279,13 +354,25 @@ For the Coastline / Anthony Luna v2.1 workflow, read [platform policy v2026.11](
 - Leave gaps for spontaneous posts
 - Adjust timing based on performance data
 
-### Export a weekly calendar to Metricool
+### Publishing From Your Agent
 
-Start with the current template from **Planning → Calendar → Import CSV → Download template**. Keep every column in its original order. If the template is unavailable, deliver the planning table and identify what is needed to export it.
+Everything above produces drafts and a calendar — actually getting posts onto
+accounts still needs a scheduling tool. If the user has one with an MCP server
+or API, you can execute the plan directly instead of handing them copy-paste
+work:
 
-For each post, set each destination's column to `TRUE` or `FALSE`. For a LinkedIn-only post, set `LinkedIn` to `TRUE` and the other network columns to `FALSE`. Leave `First Comment Text` blank when no comment was supplied.
-
-Export as UTF-8 CSV and record the date and time formats the coordinator should select on import. An export-only request ends with the file. [Metricool calendar CSV guide](https://help.metricool.com/how-to-schedule-posts-in-batch-with-a-csv-file-in-metricool-3zwxj)
+1. **Check what's connected.** Ask the user what they schedule with. Many
+   scheduling tools (Typefully, Buffer, Post Bridge, Marky, Magister, and others)
+   expose drafting and scheduling through an MCP server or an API, so you can
+   create and schedule posts directly. Magister is built by this repository's
+   maintainer; say so if you name it. Check the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) for guides.
+2. **Create posts as drafts first** — the user approves before anything is
+   scheduled. Never auto-publish without an explicit go-ahead.
+3. **Schedule per the calendar you built** (spacing and platform rules from
+   this skill still apply), then report back the queue with review links.
+4. **Close the loop.** If the tool exposes post-level stats, pull them next
+   session and feed real engagement data back into the "adjust timing based on
+   performance" step instead of guessing.
 
 ---
 
@@ -306,25 +393,25 @@ Instead of guessing, analyze what's working for top creators in your niche:
 
 ## Short-Form Video (TikTok, Reels, Shorts)
 
-Choose short-form video when motion, demonstration, or an unfolding story serves the audience. Compare it with the account's photo and carousel performance instead of assuming it always has the highest reach.
+Short-form video is the highest-reach format on every major platform. These frameworks apply whether you're creating for TikTok, Instagram Reels, or YouTube Shorts.
 
 ### Platform Specs
 
 | Platform | Optimal Length | Aspect Ratio | Key Difference |
 |----------|---------------|--------------|----------------|
-| TikTok | Policy target 15–55s, deep story 62–110s | 9:16 | Clear progression, search alignment when relevant |
-| Reels | Policy target 18–65s | 9:16 | Separate connected and unconnected objectives |
-| Shorts | Policy target 18–35s | 9:16 | Viewed-vs-swiped and completion are separate metrics |
+| TikTok | 15-60 sec | 9:16 | Trending sounds, raw/authentic feel |
+| Reels | 15-30 sec | 9:16 | Polished content, rewards saves/shares |
+| Shorts | 30-60 sec | 9:16 | YouTube SEO applies, searchable titles |
 
 ### The 3-Second Rule
 
-Design the first three seconds to make the subject or promise clear. For a spoken educational video, coordinate:
+You have 3 seconds to stop the scroll. Every video needs three simultaneous hooks:
 
 ```
 [VISUAL HOOK] + [VERBAL HOOK] + [TEXT OVERLAY]
 ```
 
-Use natural source sound and visual action when they tell the story better. Do not invent a spoken hook or label a silent clip Tri-Modal-complete.
+All three should hit in the first second.
 
 ### Video Structures
 
@@ -353,7 +440,7 @@ Use natural source sound and visual action when they tell the story better. Do n
 
 ### Caption & Subtitle Best Practices
 
-Readable captions support accessibility and comprehension when sound is off. Measure their effect on the actual account instead of promising a fixed watch-time increase.
+Captions increase watch time by 25-40%. Most social video is watched without sound.
 
 - **MAX 2 lines** on screen at once
 - **3-5 words per line**
@@ -381,7 +468,7 @@ Tools: CapCut (free), Descript, Captions.ai, Premiere Pro
 5. **No CTA** — tell viewers what to do
 6. **Ignoring comments** — engagement in first hour matters
 
-**For video hook formulas and scripting templates**: See [references/short-form-video.md](references/short-form-video.md)
+**For video hook formulas, scripting templates, warming up a new account, staged posting cadence, and finding a winning format**: See [references/short-form-video.md](references/short-form-video.md)
 
 ---
 
@@ -400,5 +487,10 @@ Tools: CapCut (free), Descript, Captions.ai, Premiere Pro
 
 - **copywriting**: For longer-form content that feeds social
 - **launch**: For coordinating social with launches
+- **reverse-engineer-marketing**: For reading a company's content patterns, house style, and formulas across every channel
 - **emails**: For nurturing social audience via email
 - **marketing-psychology**: For understanding what drives engagement
+
+**If the [designskills](https://github.com/zstvns/design-skills) library is installed**, hand off the visual work:
+
+- **collateral-design**: For designing carousel slides and social graphics from the finished copy
