@@ -231,6 +231,8 @@ Extract "content atoms" — self-contained moments from any long-form content th
 
 ## Content Calendar Structure
 
+For a [Metricool calendar export](references/metricool-calendar.md), use the current CSV template and preserve its column order. Exporting a calendar does not authorize scheduling.
+
 ### Weekly Planning Template
 
 | Day | LinkedIn | Twitter/X | Instagram |
