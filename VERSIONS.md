@@ -55,10 +55,14 @@ Current versions of all skills. Agents can compare against local versions to che
 | signup | 2.0.4 | 2026-12-11 |
 | site-architecture | 2.1.3 | 2026-11-09 |
 | sms | 1.1.5 | 2026-12-09 |
-| social | 2.7.2 | 2026-12-12 |
+| social | 2.7.3 | 2026-12-12 |
 | video | 2.4.9 | 2026-12-11 |
 
 ## Recent Changes
+
+### 2.14.61 (2026-12-12)
+
+- **social** (2.7.3) links the short-form video guide to the scoring policy and Trial Reels procedure.
 
 ### 2.14.60 (2026-12-12)
 

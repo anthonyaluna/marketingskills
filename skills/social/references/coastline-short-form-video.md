@@ -210,7 +210,7 @@ Best for: Relatable content, humor, niche communities
 
 ## v2026.11 Retention Targets, Triage and Tri-Modal SEO
 
-These are **user-supplied editorial targets**, not official platform gates or measured universal breakout thresholds. See [platform policy](platforms.md) for exact weights, modifiers, and the separate Trial Reel graduation rule.
+These are **user-supplied editorial targets**, not official platform gates or measured universal breakout thresholds. See [platform policy](coastline-platforms.md) for exact weights, modifiers, and the separate Trial Reel graduation rule.
 
 | Platform | Opening metric target | Completion target | Working duration |
 | --- | --- | --- | --- |
